@@ -1,0 +1,272 @@
+{
+  "bg_031_fearling_havencage": {
+    "name": "BG 031 Fearling Havencage",
+    "category": "shadow_realm",
+    "source": "Sheet1",
+    "file": "S1_BG_031_Fearling_Havencage_battle.png"
+  },
+  "bg_032_ghost_hunter_refuge": {
+    "name": "BG 032 Ghost Hunter Refuge",
+    "category": "shadow_realm",
+    "source": "Sheet1",
+    "file": "S1_BG_032_Ghost_Hunter_Refuge_battle.png"
+  },
+  "bg_033_cyras_chambers": {
+    "name": "BG 033 Cyras Chambers",
+    "category": "dungeon",
+    "source": "Sheet1",
+    "file": "S1_BG_033_Cyras_Chambers_battle.png"
+  },
+  "bg_035_alexandra_lab": {
+    "name": "BG 035 Alexandra Lab",
+    "category": "interior",
+    "source": "Sheet1",
+    "file": "S1_BG_035_Alexandra_Lab_battle.png"
+  },
+  "bg_036_jonemaths_lab": {
+    "name": "BG 036 Jonemaths Lab",
+    "category": "interior",
+    "source": "Sheet1",
+    "file": "S1_BG_036_Jonemaths_Lab_battle.png"
+  },
+  "bg_037_hellflame_passage": {
+    "name": "BG 037 Hellflame Passage",
+    "category": "dungeon",
+    "source": "Sheet1",
+    "file": "S1_BG_037_Hellflame_Passage_battle.png"
+  },
+  "bg_038_bartholomews_hideout": {
+    "name": "BG 038 Bartholomews Hideout",
+    "category": "town",
+    "source": "Sheet1",
+    "file": "S1_BG_038_Bartholomews_Hideout_battle.png"
+  },
+  "bg_039_death_fortress": {
+    "name": "BG 039 Death Fortress",
+    "category": "dungeon",
+    "source": "Sheet1",
+    "file": "S1_BG_039_Death_Fortress_battle.png"
+  },
+  "bg_040_fearfi_forest": {
+    "name": "BG 040 Fearfi Forest",
+    "category": "nature",
+    "source": "Sheet1",
+    "file": "S1_BG_040_Fearfi_Forest_battle.png"
+  },
+  "bg_042_dertroyes_library": {
+    "name": "BG 042 Dertroyes Library",
+    "category": "interior",
+    "source": "Sheet1",
+    "file": "S1_BG_042_Dertroyes_Library_battle.png"
+  },
+  "bg_047_hellflame_passage2": {
+    "name": "BG 047 Hellflame Passage2",
+    "category": "dungeon",
+    "source": "Sheet1",
+    "file": "S1_BG_047_Hellflame_Passage2_battle.png"
+  },
+  "bg_043_bartholoneths_hideout": {
+    "name": "BG 043 Bartholoneths Hideout",
+    "category": "town",
+    "source": "Sheet1",
+    "file": "S1_BG_043_Bartholoneths_Hideout_battle.png"
+  },
+  "bg_045_death_harbor": {
+    "name": "BG 045 Death Harbor",
+    "category": "dungeon",
+    "source": "Sheet1",
+    "file": "S1_BG_045_Death_Harbor_battle.png"
+  },
+  "bg_048_wasnale_forest": {
+    "name": "BG 048 Wasnale Forest",
+    "category": "nature",
+    "source": "Sheet1",
+    "file": "S1_BG_048_Wasnale_Forest_battle.png"
+  },
+  "bg_058_dertroyes_dungeon": {
+    "name": "BG 058 Dertroyes Dungeon",
+    "category": "dungeon",
+    "source": "Sheet1",
+    "file": "S1_BG_058_Dertroyes_Dungeon_battle.png"
+  },
+  "bg_047b_heithmee_masma": {
+    "name": "BG 047b Heithmee Masma",
+    "category": "shadow_realm",
+    "source": "Sheet1",
+    "file": "S1_BG_047b_Heithmee_Masma_battle.png"
+  },
+  "bg_046_earth_oclian_mit": {
+    "name": "BG 046 Earth Oclian Mit",
+    "category": "shadow_realm",
+    "source": "Sheet1",
+    "file": "S1_BG_046_Earth_Oclian_Mit_battle.png"
+  },
+  "bg_065_the_nix": {
+    "name": "BG 065 The Nix",
+    "category": "shadow_realm",
+    "source": "Sheet1",
+    "file": "S1_BG_065_The_Nix_battle.png"
+  },
+  "bg_055_howean_kit": {
+    "name": "BG 055 Howean Kit",
+    "category": "special",
+    "source": "Sheet1",
+    "file": "S1_BG_055_Howean_Kit_battle.png"
+  },
+  "bg_055b_dertley_caleer": {
+    "name": "BG 055b Dertley Caleer",
+    "category": "special",
+    "source": "Sheet1",
+    "file": "S1_BG_055b_Dertley_Caleer_battle.png"
+  },
+  "bg_057_fearling_bridge": {
+    "name": "BG 057 Fearling Bridge",
+    "category": "nature",
+    "source": "Sheet1",
+    "file": "S1_BG_057_Fearling_Bridge_battle.png"
+  },
+  "bg_051_coristen_flare": {
+    "name": "BG 051 Coristen Flare",
+    "category": "special",
+    "source": "Sheet1",
+    "file": "S1_BG_051_Coristen_Flare_battle.png"
+  },
+  "bg_055c_grimsalar_fortress": {
+    "name": "BG 055c Grimsalar Fortress",
+    "category": "dungeon",
+    "source": "Sheet1",
+    "file": "S1_BG_055c_Grimsalar_Fortress_battle.png"
+  },
+  "bg_056_vielis_hollow": {
+    "name": "BG 056 Vielis Hollow",
+    "category": "special",
+    "source": "Sheet1",
+    "file": "S1_BG_056_Vielis_Hollow_battle.png"
+  },
+  "bg_059_warns_lava_pit": {
+    "name": "BG 059 Warns Lava Pit",
+    "category": "dungeon",
+    "source": "Sheet1",
+    "file": "S1_BG_059_Warns_Lava_Pit_battle.png"
+  },
+  "fearlett_office": {
+    "name": "Fearlett Office",
+    "category": "interior",
+    "source": "Sheet2",
+    "file": "S2_Fearlett_Office_battle.png"
+  },
+  "fearlett_library": {
+    "name": "Fearlett Library",
+    "category": "interior",
+    "source": "Sheet2",
+    "file": "S2_Fearlett_Library_battle.png"
+  },
+  "forbidden_woods": {
+    "name": "Forbidden Woods",
+    "category": "nature",
+    "source": "Sheet2",
+    "file": "S2_Forbidden_Woods_battle.png"
+  },
+  "shadows_courtyard": {
+    "name": "Shadows Courtyard",
+    "category": "town",
+    "source": "Sheet2",
+    "file": "S2_Shadows_Courtyard_battle.png"
+  },
+  "dormitory": {
+    "name": "Dormitory",
+    "category": "interior",
+    "source": "Sheet2",
+    "file": "S2_Dormitory_battle.png"
+  },
+  "spirit_maple_tree": {
+    "name": "Spirit Maple Tree",
+    "category": "nature",
+    "source": "Sheet2",
+    "file": "S2_Spirit_Maple_Tree_battle.png"
+  },
+  "shrine_room": {
+    "name": "Shrine Room",
+    "category": "interior",
+    "source": "Sheet2",
+    "file": "S2_Shrine_Room_battle.png"
+  },
+  "washing_area": {
+    "name": "Washing Area",
+    "category": "interior",
+    "source": "Sheet2",
+    "file": "S2_Washing_Area_battle.png"
+  },
+  "ritual_room": {
+    "name": "Ritual Room",
+    "category": "interior",
+    "source": "Sheet2",
+    "file": "S2_Ritual_Room_battle.png"
+  },
+  "alchemy_room": {
+    "name": "Alchemy Room",
+    "category": "interior",
+    "source": "Sheet2",
+    "file": "S2_Alchemy_Room_battle.png"
+  },
+  "yins_image_tree": {
+    "name": "Yins Image Tree",
+    "category": "nature",
+    "source": "Sheet2",
+    "file": "S2_Yins_Image_Tree_battle.png"
+  },
+  "stone_prison": {
+    "name": "Stone Prison",
+    "category": "dungeon",
+    "source": "Sheet2",
+    "file": "S2_Stone_Prison_battle.png"
+  },
+  "bore_chamber": {
+    "name": "Bore Chamber",
+    "category": "dungeon",
+    "source": "Sheet2",
+    "file": "S2_Bore_Chamber_battle.png"
+  },
+  "iniques_throne_room": {
+    "name": "Iniques Throne Room",
+    "category": "interior",
+    "source": "Sheet2",
+    "file": "S2_Iniques_Throne_Room_battle.png"
+  },
+  "willimas_office": {
+    "name": "Willimas Office",
+    "category": "interior",
+    "source": "Sheet2",
+    "file": "S2_Willimas_Office_battle.png"
+  },
+  "vins_hideout": {
+    "name": "Vins Hideout",
+    "category": "town",
+    "source": "Sheet2",
+    "file": "S2_Vins_Hideout_battle.png"
+  },
+  "fearling_prison": {
+    "name": "Fearling Prison",
+    "category": "dungeon",
+    "source": "Sheet2",
+    "file": "S2_Fearling_Prison_battle.png"
+  },
+  "cottage_prowenspont": {
+    "name": "Cottage Prowenspont",
+    "category": "town",
+    "source": "Sheet2",
+    "file": "S2_Cottage_Prowenspont_battle.png"
+  },
+  "rowans_basement": {
+    "name": "Rowans Basement",
+    "category": "interior",
+    "source": "Sheet2",
+    "file": "S2_Rowans_Basement_battle.png"
+  },
+  "cendgs_gazebo": {
+    "name": "Cendgs Gazebo",
+    "category": "nature",
+    "source": "Sheet2",
+    "file": "S2_Cendgs_Gazebo_battle.png"
+  }
+}

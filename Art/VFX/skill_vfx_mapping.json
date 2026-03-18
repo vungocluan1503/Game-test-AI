@@ -1,0 +1,3206 @@
+[
+  {
+    "hero_id": "hero_patrick",
+    "hero_name": "Patrick Fearlett",
+    "skill_name": "Detective's Strike",
+    "skill_type": "active",
+    "element": "light",
+    "vfx_keys": [
+      "light_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "CN_002c_Electric_Surge_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_patrick",
+    "hero_name": "Patrick Fearlett",
+    "skill_name": "Keen Eye",
+    "skill_type": "passive",
+    "element": "light",
+    "vfx_keys": [
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_patrick",
+    "hero_name": "Patrick Fearlett",
+    "skill_name": "Final Deduction",
+    "skill_type": "ultimate",
+    "element": "light",
+    "vfx_keys": [
+      "shadow_aoe",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_031_Black_Vine_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_bridget",
+    "hero_name": "Bridget Fearlett",
+    "skill_name": "Research Tactics",
+    "skill_type": "active",
+    "element": "water",
+    "vfx_keys": [
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_bridget",
+    "hero_name": "Bridget Fearlett",
+    "skill_name": "Archive Knowledge",
+    "skill_type": "passive",
+    "element": "water",
+    "vfx_keys": [
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_bridget",
+    "hero_name": "Bridget Fearlett",
+    "skill_name": "Documentation Finale",
+    "skill_type": "ultimate",
+    "element": "water",
+    "vfx_keys": [
+      "light_heal",
+      "shadow_aoe"
+    ],
+    "vfx_files": [
+      "HP_001_Healing_Light_battle.png",
+      "VFX_031_Black_Vine_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_night_black",
+    "hero_name": "Night Black",
+    "skill_name": "Shadow Shield",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "light_shield"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "PR_001_Protection_Ward_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_night_black",
+    "hero_name": "Night Black",
+    "skill_name": "Dark Presence",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "shadow_debuff"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_033b_Forbidden_Hex_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_night_black",
+    "hero_name": "Night Black",
+    "skill_name": "Void Collapse",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_aoe",
+      "shadow_impact",
+      "shadow_debuff_grasp",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "VFX_031_Black_Vine_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "BM_001b_Ghosty_Grasp_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_nyx",
+    "hero_name": "Nyx",
+    "skill_name": "Night Strike",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_nyx",
+    "hero_name": "Nyx",
+    "skill_name": "Shadow Veil",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_nyx",
+    "hero_name": "Nyx",
+    "skill_name": "Midnight Frenzy",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_aoe",
+      "shadow_impact",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "VFX_031_Black_Vine_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_hal",
+    "hero_name": "Hal",
+    "skill_name": "Scholarly Wisdom",
+    "skill_type": "active",
+    "element": "light",
+    "vfx_keys": [
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_hal",
+    "hero_name": "Hal",
+    "skill_name": "Protective Aura",
+    "skill_type": "passive",
+    "element": "light",
+    "vfx_keys": [
+      "shadow_aoe",
+      "shadow_impact",
+      "shadow_aura",
+      "shadow_debuff"
+    ],
+    "vfx_files": [
+      "VFX_031_Black_Vine_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_033_Dark_Wind_battle.png",
+      "VFX_033b_Forbidden_Hex_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_hal",
+    "hero_name": "Hal",
+    "skill_name": "Ancient Ritual",
+    "skill_type": "ultimate",
+    "element": "light",
+    "vfx_keys": [
+      "light_heal",
+      "shadow_aoe"
+    ],
+    "vfx_files": [
+      "HP_001_Healing_Light_battle.png",
+      "VFX_031_Black_Vine_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_william",
+    "hero_name": "William",
+    "skill_name": "Guardian's Stance",
+    "skill_type": "active",
+    "element": "light",
+    "vfx_keys": [
+      "light_projectile",
+      "shadow_impact",
+      "shadow_debuff"
+    ],
+    "vfx_files": [
+      "CN_002c_Electric_Surge_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_033b_Forbidden_Hex_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_william",
+    "hero_name": "William",
+    "skill_name": "Iron Resolve",
+    "skill_type": "passive",
+    "element": "light",
+    "vfx_keys": [
+      "shadow_aura",
+      "shadow_debuff"
+    ],
+    "vfx_files": [
+      "VFX_033_Dark_Wind_battle.png",
+      "VFX_033b_Forbidden_Hex_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_william",
+    "hero_name": "William",
+    "skill_name": "Fortress Defense",
+    "skill_type": "ultimate",
+    "element": "light",
+    "vfx_keys": [
+      "light_projectile",
+      "shadow_impact",
+      "light_shield",
+      "shadow_aoe"
+    ],
+    "vfx_files": [
+      "CN_002c_Electric_Surge_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "PR_001_Protection_Ward_battle.png",
+      "VFX_031_Black_Vine_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_bonnie",
+    "hero_name": "Bonnie",
+    "skill_name": "Healing Touch",
+    "skill_type": "active",
+    "element": "nature",
+    "vfx_keys": [
+      "light_heal"
+    ],
+    "vfx_files": [
+      "HP_001_Healing_Light_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_bonnie",
+    "hero_name": "Bonnie",
+    "skill_name": "Bloom Aura",
+    "skill_type": "passive",
+    "element": "nature",
+    "vfx_keys": [
+      "light_heal",
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "HP_001_Healing_Light_battle.png",
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_bonnie",
+    "hero_name": "Bonnie",
+    "skill_name": "Floral Sanctuary",
+    "skill_type": "ultimate",
+    "element": "nature",
+    "vfx_keys": [
+      "light_heal",
+      "shadow_aura",
+      "light_shield",
+      "nature_aoe"
+    ],
+    "vfx_files": [
+      "HP_001_Healing_Light_battle.png",
+      "VFX_033_Dark_Wind_battle.png",
+      "PR_001_Protection_Ward_battle.png",
+      "MX_031_Earthquake_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_asheneth",
+    "hero_name": "Asheneth",
+    "skill_name": "Fear Manifestation",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_asheneth",
+    "hero_name": "Asheneth",
+    "skill_name": "Dread Presence",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_aoe",
+      "shadow_impact",
+      "shadow_aura",
+      "shadow_debuff"
+    ],
+    "vfx_files": [
+      "VFX_031_Black_Vine_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_033_Dark_Wind_battle.png",
+      "VFX_033b_Forbidden_Hex_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_asheneth",
+    "hero_name": "Asheneth",
+    "skill_name": "Nightmare Realm",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_aoe",
+      "shadow_impact",
+      "shadow_heal",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "VFX_031_Black_Vine_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "SS_002_Reanimation_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_stryker",
+    "hero_name": "Stryker",
+    "skill_name": "Shadow Strike",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_stryker",
+    "hero_name": "Stryker",
+    "skill_name": "Darkness Insight",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_stryker",
+    "hero_name": "Stryker",
+    "skill_name": "Abyssal Revelation",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_aoe",
+      "shadow_impact",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "VFX_031_Black_Vine_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_patrick_awakened",
+    "hero_name": "Patrick (Awakened)",
+    "skill_name": "Brilliant Deduction",
+    "skill_type": "active",
+    "element": "light",
+    "vfx_keys": [
+      "light_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "CN_002c_Electric_Surge_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_patrick_awakened",
+    "hero_name": "Patrick (Awakened)",
+    "skill_name": "Enlightened Mind",
+    "skill_type": "passive",
+    "element": "light",
+    "vfx_keys": [
+      "shadow_aura",
+      "shadow_debuff_grasp"
+    ],
+    "vfx_files": [
+      "VFX_033_Dark_Wind_battle.png",
+      "BM_001b_Ghosty_Grasp_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_patrick_awakened",
+    "hero_name": "Patrick (Awakened)",
+    "skill_name": "Transcendent Truth",
+    "skill_type": "ultimate",
+    "element": "light",
+    "vfx_keys": [
+      "light_projectile",
+      "shadow_impact",
+      "light_heal",
+      "shadow_aoe"
+    ],
+    "vfx_files": [
+      "CN_002c_Electric_Surge_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "HP_001_Healing_Light_battle.png",
+      "VFX_031_Black_Vine_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_patrick_school",
+    "hero_name": "Patrick (School Uniform)",
+    "skill_name": "Quick Strike",
+    "skill_type": "active",
+    "element": "light",
+    "vfx_keys": [
+      "light_projectile",
+      "shadow_impact",
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "CN_002c_Electric_Surge_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_patrick_school",
+    "hero_name": "Patrick (School Uniform)",
+    "skill_name": "Hidden Talent",
+    "skill_type": "passive",
+    "element": "light",
+    "vfx_keys": [
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_patrick_school",
+    "hero_name": "Patrick (School Uniform)",
+    "skill_name": "School Pride",
+    "skill_type": "ultimate",
+    "element": "light",
+    "vfx_keys": [
+      "shadow_aoe",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_031_Black_Vine_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_night_black_alt",
+    "hero_name": "Night Black Alt",
+    "skill_name": "Dark Analysis",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_night_black_alt",
+    "hero_name": "Night Black Alt",
+    "skill_name": "Shadow Archive",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_night_black_alt",
+    "hero_name": "Night Black Alt",
+    "skill_name": "Void Documentation",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_aoe",
+      "shadow_impact",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "VFX_031_Black_Vine_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_bridget_festival",
+    "hero_name": "Bridget (Festival)",
+    "skill_name": "Festival Cheer",
+    "skill_type": "active",
+    "element": "light",
+    "vfx_keys": [
+      "light_heal"
+    ],
+    "vfx_files": [
+      "HP_001_Healing_Light_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_bridget_festival",
+    "hero_name": "Bridget (Festival)",
+    "skill_name": "Celebration Aura",
+    "skill_type": "passive",
+    "element": "light",
+    "vfx_keys": [
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_bridget_festival",
+    "hero_name": "Bridget (Festival)",
+    "skill_name": "Festival Finale",
+    "skill_type": "ultimate",
+    "element": "light",
+    "vfx_keys": [
+      "light_heal",
+      "shadow_aoe"
+    ],
+    "vfx_files": [
+      "HP_001_Healing_Light_battle.png",
+      "VFX_031_Black_Vine_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_bridget_exorcist",
+    "hero_name": "Bridget (Exorcist)",
+    "skill_name": "Holy Seal",
+    "skill_type": "active",
+    "element": "light",
+    "vfx_keys": [
+      "light_projectile",
+      "shadow_impact",
+      "shadow_debuff_grasp"
+    ],
+    "vfx_files": [
+      "CN_002c_Electric_Surge_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "BM_001b_Ghosty_Grasp_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_bridget_exorcist",
+    "hero_name": "Bridget (Exorcist)",
+    "skill_name": "Spiritual Insight",
+    "skill_type": "passive",
+    "element": "light",
+    "vfx_keys": [
+      "light_projectile",
+      "shadow_impact",
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "CN_002c_Electric_Surge_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_bridget_exorcist",
+    "hero_name": "Bridget (Exorcist)",
+    "skill_name": "Purification Ritual",
+    "skill_type": "ultimate",
+    "element": "light",
+    "vfx_keys": [
+      "shadow_aoe",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_031_Black_Vine_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_fenris",
+    "hero_name": "Fenris",
+    "skill_name": "Bloodthirst",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "shadow_heal"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "SS_002_Reanimation_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_fenris",
+    "hero_name": "Fenris",
+    "skill_name": "Crimson Aura",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_heal",
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "SS_002_Reanimation_battle.png",
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_fenris",
+    "hero_name": "Fenris",
+    "skill_name": "Blood Moon Rise",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_aoe",
+      "shadow_impact",
+      "shadow_heal",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "VFX_031_Black_Vine_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "SS_002_Reanimation_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_vylia",
+    "hero_name": "Vylia",
+    "skill_name": "Enchanting Song",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_debuff_grasp"
+    ],
+    "vfx_files": [
+      "BM_001b_Ghosty_Grasp_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_vylia",
+    "hero_name": "Vylia",
+    "skill_name": "Ethereal Grace",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_vylia",
+    "hero_name": "Vylia",
+    "skill_name": "Phantom Waltz",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_heal",
+      "shadow_debuff_grasp",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "SS_002_Reanimation_battle.png",
+      "BM_001b_Ghosty_Grasp_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_astaith",
+    "hero_name": "Astaith",
+    "skill_name": "Tome of Wisdom",
+    "skill_type": "active",
+    "element": "light",
+    "vfx_keys": [
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_astaith",
+    "hero_name": "Astaith",
+    "skill_name": "Archive Guardian",
+    "skill_type": "passive",
+    "element": "light",
+    "vfx_keys": [
+      "light_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "CN_002c_Electric_Surge_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_astaith",
+    "hero_name": "Astaith",
+    "skill_name": "Forbidden Knowledge",
+    "skill_type": "ultimate",
+    "element": "light",
+    "vfx_keys": [
+      "shadow_aoe",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_031_Black_Vine_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_bartholomew",
+    "hero_name": "Bartholomew",
+    "skill_name": "Obsidian Wall",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_aoe",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_031_Black_Vine_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_bartholomew",
+    "hero_name": "Bartholomew",
+    "skill_name": "Eternal Guard",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_aura",
+      "shadow_debuff"
+    ],
+    "vfx_files": [
+      "VFX_033_Dark_Wind_battle.png",
+      "VFX_033b_Forbidden_Hex_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_bartholomew",
+    "hero_name": "Bartholomew",
+    "skill_name": "Twilight Fortress",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "light_shield",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "PR_001_Protection_Ward_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_maria",
+    "hero_name": "Maria",
+    "skill_name": "Shadow Pirouette",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_maria",
+    "hero_name": "Maria",
+    "skill_name": "Lunar Grace",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_maria",
+    "hero_name": "Maria",
+    "skill_name": "Eclipse Ballet",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_rubyeen",
+    "hero_name": "Rubyeen",
+    "skill_name": "Fireblast",
+    "skill_type": "active",
+    "element": "fire",
+    "vfx_keys": [
+      "fire_projectile",
+      "fire_impact",
+      "fire_dot"
+    ],
+    "vfx_files": [
+      "VF_023_Cursed_Flames_battle.png",
+      "DS_002_Soulfire_Slash_battle.png",
+      "FN_001_Lone_Embers_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_rubyeen",
+    "hero_name": "Rubyeen",
+    "skill_name": "Flame Aura",
+    "skill_type": "passive",
+    "element": "fire",
+    "vfx_keys": [
+      "fire_projectile",
+      "fire_impact",
+      "fire_buff",
+      "fire_dot"
+    ],
+    "vfx_files": [
+      "VF_023_Cursed_Flames_battle.png",
+      "DS_002_Soulfire_Slash_battle.png",
+      "VF_004_Raging_Howl_battle.png",
+      "FN_001_Lone_Embers_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_rubyeen",
+    "hero_name": "Rubyeen",
+    "skill_name": "Infernal Eruption",
+    "skill_type": "ultimate",
+    "element": "fire",
+    "vfx_keys": [
+      "fire_aoe",
+      "fire_impact",
+      "fire_dot"
+    ],
+    "vfx_files": [
+      "BM_001_Helflame_Wave_battle.png",
+      "DS_002_Soulfire_Slash_battle.png",
+      "FN_001_Lone_Embers_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_savannah",
+    "hero_name": "Savannah",
+    "skill_name": "Frozen Barrier",
+    "skill_type": "active",
+    "element": "water",
+    "vfx_keys": [
+      "water_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "CN_001_Conjure_Frost_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_savannah",
+    "hero_name": "Savannah",
+    "skill_name": "Eternal Winter",
+    "skill_type": "passive",
+    "element": "water",
+    "vfx_keys": [
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_savannah",
+    "hero_name": "Savannah",
+    "skill_name": "Blizzard Fortress",
+    "skill_type": "ultimate",
+    "element": "water",
+    "vfx_keys": [
+      "water_projectile",
+      "shadow_impact",
+      "light_shield",
+      "shadow_aoe"
+    ],
+    "vfx_files": [
+      "CN_001_Conjure_Frost_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "PR_001_Protection_Ward_battle.png",
+      "VFX_031_Black_Vine_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_imer",
+    "hero_name": "Imer",
+    "skill_name": "Nature's Embrace",
+    "skill_type": "active",
+    "element": "nature",
+    "vfx_keys": [
+      "light_heal",
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "HP_001_Healing_Light_battle.png",
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_imer",
+    "hero_name": "Imer",
+    "skill_name": "Forest Blessing",
+    "skill_type": "passive",
+    "element": "nature",
+    "vfx_keys": [
+      "nature_projectile",
+      "shadow_impact",
+      "light_heal",
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_023_Toxic_Bomb_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "HP_001_Healing_Light_battle.png",
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_imer",
+    "hero_name": "Imer",
+    "skill_name": "Primordial Growth",
+    "skill_type": "ultimate",
+    "element": "nature",
+    "vfx_keys": [
+      "light_heal",
+      "nature_aoe"
+    ],
+    "vfx_files": [
+      "HP_001_Healing_Light_battle.png",
+      "MX_031_Earthquake_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_falwin",
+    "hero_name": "Falwin",
+    "skill_name": "Shadow Strike",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_falwin",
+    "hero_name": "Falwin",
+    "skill_name": "Silent Footsteps",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_falwin",
+    "hero_name": "Falwin",
+    "skill_name": "Death from Shadows",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "shadow_debuff",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_033b_Forbidden_Hex_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_daryl",
+    "hero_name": "Daryl",
+    "skill_name": "Arcane Bolt",
+    "skill_type": "active",
+    "element": "light",
+    "vfx_keys": [
+      "light_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "CN_002c_Electric_Surge_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_daryl",
+    "hero_name": "Daryl",
+    "skill_name": "Mana Shield",
+    "skill_type": "passive",
+    "element": "light",
+    "vfx_keys": [
+      "light_heal",
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "HP_001_Healing_Light_battle.png",
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_daryl",
+    "hero_name": "Daryl",
+    "skill_name": "Spell Convergence",
+    "skill_type": "ultimate",
+    "element": "light",
+    "vfx_keys": [
+      "shadow_aoe",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_031_Black_Vine_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_leroy",
+    "hero_name": "Leroy",
+    "skill_name": "Iron Bastion",
+    "skill_type": "active",
+    "element": "light",
+    "vfx_keys": [
+      "light_projectile",
+      "shadow_impact",
+      "light_shield"
+    ],
+    "vfx_files": [
+      "CN_002c_Electric_Surge_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "PR_001_Protection_Ward_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_leroy",
+    "hero_name": "Leroy",
+    "skill_name": "Steel Resolve",
+    "skill_type": "passive",
+    "element": "light",
+    "vfx_keys": [
+      "shadow_aura",
+      "shadow_debuff"
+    ],
+    "vfx_files": [
+      "VFX_033_Dark_Wind_battle.png",
+      "VFX_033b_Forbidden_Hex_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_leroy",
+    "hero_name": "Leroy",
+    "skill_name": "Last Stand",
+    "skill_type": "ultimate",
+    "element": "light",
+    "vfx_keys": [
+      "light_projectile",
+      "shadow_impact",
+      "shadow_aoe"
+    ],
+    "vfx_files": [
+      "CN_002c_Electric_Surge_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_031_Black_Vine_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_callum",
+    "hero_name": "Callum",
+    "skill_name": "Shadow Combo",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_callum",
+    "hero_name": "Callum",
+    "skill_name": "Dark Momentum",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_callum",
+    "hero_name": "Callum",
+    "skill_name": "Shadow Cyclone",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_aoe",
+      "shadow_impact",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "VFX_031_Black_Vine_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_whisper_ghost",
+    "hero_name": "Whisper Ghost",
+    "skill_name": "Ethereal Whisper",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_whisper_ghost",
+    "hero_name": "Whisper Ghost",
+    "skill_name": "Prophecy",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_whisper_ghost",
+    "hero_name": "Whisper Ghost",
+    "skill_name": "Voice of Fate",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "light_shield",
+      "shadow_debuff_grasp",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "PR_001_Protection_Ward_battle.png",
+      "BM_001b_Ghosty_Grasp_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_sal",
+    "hero_name": "Sal",
+    "skill_name": "Flame Spin",
+    "skill_type": "active",
+    "element": "fire",
+    "vfx_keys": [
+      "fire_projectile",
+      "fire_impact",
+      "fire_dot"
+    ],
+    "vfx_files": [
+      "VF_023_Cursed_Flames_battle.png",
+      "DS_002_Soulfire_Slash_battle.png",
+      "FN_001_Lone_Embers_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_sal",
+    "hero_name": "Sal",
+    "skill_name": "Burning Rhythm",
+    "skill_type": "passive",
+    "element": "fire",
+    "vfx_keys": [
+      "fire_projectile",
+      "fire_impact",
+      "fire_buff",
+      "fire_dot"
+    ],
+    "vfx_files": [
+      "VF_023_Cursed_Flames_battle.png",
+      "DS_002_Soulfire_Slash_battle.png",
+      "VF_004_Raging_Howl_battle.png",
+      "FN_001_Lone_Embers_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_sal",
+    "hero_name": "Sal",
+    "skill_name": "Inferno Waltz",
+    "skill_type": "ultimate",
+    "element": "fire",
+    "vfx_keys": [
+      "fire_aoe",
+      "fire_impact"
+    ],
+    "vfx_files": [
+      "BM_001_Helflame_Wave_battle.png",
+      "DS_002_Soulfire_Slash_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_jess",
+    "hero_name": "Jess",
+    "skill_name": "Resonant Shield",
+    "skill_type": "active",
+    "element": "light",
+    "vfx_keys": [
+      "light_projectile",
+      "shadow_impact",
+      "light_shield"
+    ],
+    "vfx_files": [
+      "CN_002c_Electric_Surge_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "PR_001_Protection_Ward_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_jess",
+    "hero_name": "Jess",
+    "skill_name": "Harmonic Defense",
+    "skill_type": "passive",
+    "element": "light",
+    "vfx_keys": [
+      "light_heal",
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "HP_001_Healing_Light_battle.png",
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_jess",
+    "hero_name": "Jess",
+    "skill_name": "Echo Reverberation",
+    "skill_type": "ultimate",
+    "element": "light",
+    "vfx_keys": [
+      "light_projectile",
+      "shadow_impact",
+      "light_shield",
+      "shadow_aoe"
+    ],
+    "vfx_files": [
+      "CN_002c_Electric_Surge_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "PR_001_Protection_Ward_battle.png",
+      "VFX_031_Black_Vine_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_wendy",
+    "hero_name": "Wendy",
+    "skill_name": "Toxic Sting",
+    "skill_type": "active",
+    "element": "nature",
+    "vfx_keys": [
+      "nature_projectile",
+      "shadow_impact",
+      "shadow_dot"
+    ],
+    "vfx_files": [
+      "VFX_023_Toxic_Bomb_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_028_Black_Vine_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_wendy",
+    "hero_name": "Wendy",
+    "skill_name": "Venomous Growth",
+    "skill_type": "passive",
+    "element": "nature",
+    "vfx_keys": [
+      "nature_projectile",
+      "shadow_impact",
+      "shadow_aura",
+      "shadow_dot"
+    ],
+    "vfx_files": [
+      "VFX_023_Toxic_Bomb_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_033_Dark_Wind_battle.png",
+      "VFX_028_Black_Vine_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_wendy",
+    "hero_name": "Wendy",
+    "skill_name": "Deadly Blossom",
+    "skill_type": "ultimate",
+    "element": "nature",
+    "vfx_keys": [
+      "nature_aoe",
+      "shadow_impact",
+      "shadow_dot"
+    ],
+    "vfx_files": [
+      "MX_031_Earthquake_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_028_Black_Vine_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_dr_sophia",
+    "hero_name": "Dr Sophia",
+    "skill_name": "Holy Light",
+    "skill_type": "active",
+    "element": "light",
+    "vfx_keys": [
+      "light_heal"
+    ],
+    "vfx_files": [
+      "HP_001_Healing_Light_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_dr_sophia",
+    "hero_name": "Dr Sophia",
+    "skill_name": "Divine Blessing",
+    "skill_type": "passive",
+    "element": "light",
+    "vfx_keys": [
+      "light_projectile",
+      "shadow_impact",
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "CN_002c_Electric_Surge_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_dr_sophia",
+    "hero_name": "Dr Sophia",
+    "skill_name": "Sacred Circle",
+    "skill_type": "ultimate",
+    "element": "light",
+    "vfx_keys": [
+      "light_projectile",
+      "shadow_impact",
+      "light_heal",
+      "shadow_aoe"
+    ],
+    "vfx_files": [
+      "CN_002c_Electric_Surge_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "HP_001_Healing_Light_battle.png",
+      "VFX_031_Black_Vine_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_theo",
+    "hero_name": "Theo",
+    "skill_name": "Backstab",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_theo",
+    "hero_name": "Theo",
+    "skill_name": "Shadow Stealth",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_theo",
+    "hero_name": "Theo",
+    "skill_name": "Thief's Escape",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_void_caller",
+    "hero_name": "Void Caller",
+    "skill_name": "Void Bolt",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "shadow_debuff"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_033b_Forbidden_Hex_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_void_caller",
+    "hero_name": "Void Caller",
+    "skill_name": "Abyssal Aura",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_void_caller",
+    "hero_name": "Void Caller",
+    "skill_name": "Void Summon",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_aoe",
+      "shadow_impact",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "VFX_031_Black_Vine_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_asaa",
+    "hero_name": "Asaa",
+    "skill_name": "Crystal Shard",
+    "skill_type": "active",
+    "element": "water",
+    "vfx_keys": [
+      "water_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "CN_001_Conjure_Frost_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_asaa",
+    "hero_name": "Asaa",
+    "skill_name": "Icy Lattice",
+    "skill_type": "passive",
+    "element": "water",
+    "vfx_keys": [
+      "water_projectile",
+      "shadow_impact",
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "CN_001_Conjure_Frost_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_asaa",
+    "hero_name": "Asaa",
+    "skill_name": "Crystalline Barrier",
+    "skill_type": "ultimate",
+    "element": "water",
+    "vfx_keys": [
+      "water_projectile",
+      "shadow_impact",
+      "light_shield",
+      "shadow_aoe"
+    ],
+    "vfx_files": [
+      "CN_001_Conjure_Frost_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "PR_001_Protection_Ward_battle.png",
+      "VFX_031_Black_Vine_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_jonmath",
+    "hero_name": "Jonmath",
+    "skill_name": "Balance Strike",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_jonmath",
+    "hero_name": "Jonmath",
+    "skill_name": "Twilight Harmony",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_jonmath",
+    "hero_name": "Jonmath",
+    "skill_name": "Dusk and Dawn",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "shadow_heal",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "SS_002_Reanimation_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_mason",
+    "hero_name": "Mason",
+    "skill_name": "Beast Strike",
+    "skill_type": "active",
+    "element": "nature",
+    "vfx_keys": [
+      "nature_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_023_Toxic_Bomb_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_mason",
+    "hero_name": "Mason",
+    "skill_name": "Wild Instinct",
+    "skill_type": "passive",
+    "element": "nature",
+    "vfx_keys": [
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_mason",
+    "hero_name": "Mason",
+    "skill_name": "Stampede Fury",
+    "skill_type": "ultimate",
+    "element": "nature",
+    "vfx_keys": [
+      "nature_aoe",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "MX_031_Earthquake_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_savannwn",
+    "hero_name": "Savannwn",
+    "skill_name": "Plague Strike",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_savannwn",
+    "hero_name": "Savannwn",
+    "skill_name": "Infection Aura",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_savannwn",
+    "hero_name": "Savannwn",
+    "skill_name": "Epidemic",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_aoe",
+      "shadow_impact",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "VFX_031_Black_Vine_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_ian",
+    "hero_name": "Ian",
+    "skill_name": "String Control",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_debuff_grasp"
+    ],
+    "vfx_files": [
+      "BM_001b_Ghosty_Grasp_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_ian",
+    "hero_name": "Ian",
+    "skill_name": "Puppet Master",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_ian",
+    "hero_name": "Ian",
+    "skill_name": "Fate's Strings",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_debuff_grasp",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "BM_001b_Ghosty_Grasp_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_mirror_image",
+    "hero_name": "Mirror Image",
+    "skill_name": "Reflection",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_mirror_image",
+    "hero_name": "Mirror Image",
+    "skill_name": "Mirror Shield",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_mirror_image",
+    "hero_name": "Mirror Image",
+    "skill_name": "Reality Fracture",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_debuff_grasp",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "BM_001b_Ghosty_Grasp_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_ghost_imique",
+    "hero_name": "Ghost Imique",
+    "skill_name": "Stellar Guidance",
+    "skill_type": "active",
+    "element": "light",
+    "vfx_keys": [
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_ghost_imique",
+    "hero_name": "Ghost Imique",
+    "skill_name": "Cosmic Blessing",
+    "skill_type": "passive",
+    "element": "light",
+    "vfx_keys": [
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_ghost_imique",
+    "hero_name": "Ghost Imique",
+    "skill_name": "Fate's Touch",
+    "skill_type": "ultimate",
+    "element": "light",
+    "vfx_keys": [
+      "light_projectile",
+      "shadow_impact",
+      "shadow_aoe"
+    ],
+    "vfx_files": [
+      "CN_002c_Electric_Surge_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_031_Black_Vine_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_fearling_queen",
+    "hero_name": "Fearling Queen",
+    "skill_name": "Obsessive Strike",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_fearling_queen",
+    "hero_name": "Fearling Queen",
+    "skill_name": "Haunting Presence",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_fearling_queen",
+    "hero_name": "Fearling Queen",
+    "skill_name": "Obsession Overflow",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_sinclair",
+    "hero_name": "Sinclair",
+    "skill_name": "Death's Touch",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_sinclair",
+    "hero_name": "Sinclair",
+    "skill_name": "Grim Reaper",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_sinclair",
+    "hero_name": "Sinclair",
+    "skill_name": "Reap Souls",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_faith",
+    "hero_name": "Faith",
+    "skill_name": "Hope's Light",
+    "skill_type": "active",
+    "element": "light",
+    "vfx_keys": [
+      "light_heal"
+    ],
+    "vfx_files": [
+      "HP_001_Healing_Light_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_faith",
+    "hero_name": "Faith",
+    "skill_name": "Inspiring Presence",
+    "skill_type": "passive",
+    "element": "light",
+    "vfx_keys": [
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_faith",
+    "hero_name": "Faith",
+    "skill_name": "Beacon of Hope",
+    "skill_type": "ultimate",
+    "element": "light",
+    "vfx_keys": [
+      "light_heal",
+      "shadow_aoe"
+    ],
+    "vfx_files": [
+      "HP_001_Healing_Light_battle.png",
+      "VFX_031_Black_Vine_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_marley",
+    "hero_name": "Marley",
+    "skill_name": "Precision Kill",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_marley",
+    "hero_name": "Marley",
+    "skill_name": "Shadows Cloak",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_marley",
+    "hero_name": "Marley",
+    "skill_name": "Midnight Strike",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_memory_ghost",
+    "hero_name": "Memory Ghost",
+    "skill_name": "Remember",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_memory_ghost",
+    "hero_name": "Memory Ghost",
+    "skill_name": "Echo of Past",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_memory_ghost",
+    "hero_name": "Memory Ghost",
+    "skill_name": "Haunting Memory",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_debuff_grasp",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "BM_001b_Ghosty_Grasp_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_cosmic_child",
+    "hero_name": "Cosmic Child",
+    "skill_name": "Cosmic Burst",
+    "skill_type": "active",
+    "element": "light",
+    "vfx_keys": [
+      "shadow_aoe",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_031_Black_Vine_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_cosmic_child",
+    "hero_name": "Cosmic Child",
+    "skill_name": "Stellar Blessing",
+    "skill_type": "passive",
+    "element": "light",
+    "vfx_keys": [
+      "light_projectile",
+      "shadow_impact",
+      "shadow_aura",
+      "light_shield"
+    ],
+    "vfx_files": [
+      "CN_002c_Electric_Surge_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_033_Dark_Wind_battle.png",
+      "PR_001_Protection_Ward_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_cosmic_child",
+    "hero_name": "Cosmic Child",
+    "skill_name": "Big Bang",
+    "skill_type": "ultimate",
+    "element": "light",
+    "vfx_keys": [
+      "light_projectile",
+      "shadow_impact",
+      "shadow_aoe"
+    ],
+    "vfx_files": [
+      "CN_002c_Electric_Surge_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_031_Black_Vine_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_fearling_king",
+    "hero_name": "Fearling King",
+    "skill_name": "Void Barrier",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "light_shield"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "PR_001_Protection_Ward_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_fearling_king",
+    "hero_name": "Fearling King",
+    "skill_name": "Empty Void",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_fearling_king",
+    "hero_name": "Fearling King",
+    "skill_name": "Void Devour",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "light_shield",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "PR_001_Protection_Ward_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_jlex",
+    "hero_name": "Jlex",
+    "skill_name": "Neon Slash",
+    "skill_type": "active",
+    "element": "light",
+    "vfx_keys": [
+      "light_projectile",
+      "shadow_impact",
+      "fire_dot"
+    ],
+    "vfx_files": [
+      "CN_002c_Electric_Surge_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "FN_001_Lone_Embers_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_jlex",
+    "hero_name": "Jlex",
+    "skill_name": "Cyber Reflexes",
+    "skill_type": "passive",
+    "element": "light",
+    "vfx_keys": [
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_jlex",
+    "hero_name": "Jlex",
+    "skill_name": "Digital Explosion",
+    "skill_type": "ultimate",
+    "element": "light",
+    "vfx_keys": [
+      "light_projectile",
+      "shadow_impact",
+      "shadow_aoe"
+    ],
+    "vfx_files": [
+      "CN_002c_Electric_Surge_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_031_Black_Vine_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_veila",
+    "hero_name": "Veila",
+    "skill_name": "Sorrowful Cry",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_veila",
+    "hero_name": "Veila",
+    "skill_name": "Grief Aura",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_heal"
+    ],
+    "vfx_files": [
+      "SS_002_Reanimation_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_veila",
+    "hero_name": "Veila",
+    "skill_name": "Tears of Loss",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_heal",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "SS_002_Reanimation_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_kylie",
+    "hero_name": "Kylie",
+    "skill_name": "Sprout Heal",
+    "skill_type": "active",
+    "element": "nature",
+    "vfx_keys": [
+      "light_heal"
+    ],
+    "vfx_files": [
+      "HP_001_Healing_Light_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_kylie",
+    "hero_name": "Kylie",
+    "skill_name": "Sprite Blessing",
+    "skill_type": "passive",
+    "element": "nature",
+    "vfx_keys": [
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_kylie",
+    "hero_name": "Kylie",
+    "skill_name": "Forest Sanctuary",
+    "skill_type": "ultimate",
+    "element": "nature",
+    "vfx_keys": [
+      "light_heal",
+      "nature_aoe"
+    ],
+    "vfx_files": [
+      "HP_001_Healing_Light_battle.png",
+      "MX_031_Earthquake_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_isaac",
+    "hero_name": "Isaac",
+    "skill_name": "Lightning Strike",
+    "skill_type": "active",
+    "element": "light",
+    "vfx_keys": [
+      "light_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "CN_002c_Electric_Surge_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_isaac",
+    "hero_name": "Isaac",
+    "skill_name": "Static Field",
+    "skill_type": "passive",
+    "element": "light",
+    "vfx_keys": [
+      "light_projectile",
+      "shadow_impact",
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "CN_002c_Electric_Surge_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_isaac",
+    "hero_name": "Isaac",
+    "skill_name": "Thunderstorm",
+    "skill_type": "ultimate",
+    "element": "light",
+    "vfx_keys": [
+      "shadow_aoe",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_031_Black_Vine_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_bartholomet",
+    "hero_name": "Bartholomet",
+    "skill_name": "Meditation",
+    "skill_type": "active",
+    "element": "light",
+    "vfx_keys": [
+      "light_heal"
+    ],
+    "vfx_files": [
+      "HP_001_Healing_Light_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_bartholomet",
+    "hero_name": "Bartholomet",
+    "skill_name": "Inner Peace",
+    "skill_type": "passive",
+    "element": "light",
+    "vfx_keys": [
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_bartholomet",
+    "hero_name": "Bartholomet",
+    "skill_name": "Enlightened Stance",
+    "skill_type": "ultimate",
+    "element": "light",
+    "vfx_keys": [
+      "light_projectile",
+      "shadow_impact",
+      "light_shield",
+      "shadow_aoe"
+    ],
+    "vfx_files": [
+      "CN_002c_Electric_Surge_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "PR_001_Protection_Ward_battle.png",
+      "VFX_031_Black_Vine_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_neix",
+    "hero_name": "Neix",
+    "skill_name": "Mana Drain",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "shadow_debuff"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_033b_Forbidden_Hex_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_neix",
+    "hero_name": "Neix",
+    "skill_name": "Corruption Aura",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_neix",
+    "hero_name": "Neix",
+    "skill_name": "Arcane Corruption",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_aoe",
+      "shadow_impact",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "VFX_031_Black_Vine_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_fearling_soldier",
+    "hero_name": "Fearling Soldier",
+    "skill_name": "Frostbite",
+    "skill_type": "active",
+    "element": "water",
+    "vfx_keys": [
+      "water_projectile",
+      "shadow_impact",
+      "shadow_debuff_grasp"
+    ],
+    "vfx_files": [
+      "CN_001_Conjure_Frost_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "BM_001b_Ghosty_Grasp_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_fearling_soldier",
+    "hero_name": "Fearling Soldier",
+    "skill_name": "Frozen Sight",
+    "skill_type": "passive",
+    "element": "water",
+    "vfx_keys": [
+      "water_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "CN_001_Conjure_Frost_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_fearling_soldier",
+    "hero_name": "Fearling Soldier",
+    "skill_name": "Ice Age",
+    "skill_type": "ultimate",
+    "element": "water",
+    "vfx_keys": [
+      "light_shield",
+      "shadow_debuff_grasp",
+      "shadow_aoe"
+    ],
+    "vfx_files": [
+      "PR_001_Protection_Ward_battle.png",
+      "BM_001b_Ghosty_Grasp_battle.png",
+      "VFX_031_Black_Vine_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_wrathos",
+    "hero_name": "Wrathos",
+    "skill_name": "Savage Claw",
+    "skill_type": "active",
+    "element": "nature",
+    "vfx_keys": [
+      "nature_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_023_Toxic_Bomb_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_wrathos",
+    "hero_name": "Wrathos",
+    "skill_name": "Primal Rage",
+    "skill_type": "passive",
+    "element": "nature",
+    "vfx_keys": [
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_wrathos",
+    "hero_name": "Wrathos",
+    "skill_name": "Bestial Fury",
+    "skill_type": "ultimate",
+    "element": "nature",
+    "vfx_keys": [
+      "nature_aoe",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "MX_031_Earthquake_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_sylvia",
+    "hero_name": "Sylvia",
+    "skill_name": "Shadow Thread",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_sylvia",
+    "hero_name": "Sylvia",
+    "skill_name": "Fate Weaving",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_sylvia",
+    "hero_name": "Sylvia",
+    "skill_name": "Destiny Woven",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "light_shield",
+      "shadow_debuff_grasp",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "PR_001_Protection_Ward_battle.png",
+      "BM_001b_Ghosty_Grasp_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_fearer_hunter",
+    "hero_name": "Fearer Hunter",
+    "skill_name": "Beast Command",
+    "skill_type": "active",
+    "element": "nature",
+    "vfx_keys": [
+      "nature_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_023_Toxic_Bomb_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_fearer_hunter",
+    "hero_name": "Fearer Hunter",
+    "skill_name": "Wild Bond",
+    "skill_type": "passive",
+    "element": "nature",
+    "vfx_keys": [
+      "nature_projectile",
+      "shadow_impact",
+      "shadow_aura",
+      "light_shield"
+    ],
+    "vfx_files": [
+      "VFX_023_Toxic_Bomb_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_033_Dark_Wind_battle.png",
+      "PR_001_Protection_Ward_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_fearer_hunter",
+    "hero_name": "Fearer Hunter",
+    "skill_name": "Stampede Alliance",
+    "skill_type": "ultimate",
+    "element": "nature",
+    "vfx_keys": [
+      "nature_projectile",
+      "shadow_impact",
+      "light_shield",
+      "nature_aoe"
+    ],
+    "vfx_files": [
+      "VFX_023_Toxic_Bomb_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "PR_001_Protection_Ward_battle.png",
+      "MX_031_Earthquake_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_grimora",
+    "hero_name": "Grimora",
+    "skill_name": "Void Command",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_grimora",
+    "hero_name": "Grimora",
+    "skill_name": "Nothingness Aura",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_grimora",
+    "hero_name": "Grimora",
+    "skill_name": "Absolute Void",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_aoe",
+      "shadow_impact",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "VFX_031_Black_Vine_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_thera",
+    "hero_name": "Thera",
+    "skill_name": "Siren Song",
+    "skill_type": "active",
+    "element": "water",
+    "vfx_keys": [
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_thera",
+    "hero_name": "Thera",
+    "skill_name": "Sound Echo",
+    "skill_type": "passive",
+    "element": "water",
+    "vfx_keys": [
+      "water_projectile",
+      "shadow_impact",
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "CN_001_Conjure_Frost_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_thera",
+    "hero_name": "Thera",
+    "skill_name": "Siren's Call",
+    "skill_type": "ultimate",
+    "element": "water",
+    "vfx_keys": [
+      "water_projectile",
+      "shadow_impact",
+      "shadow_debuff_grasp",
+      "shadow_aoe"
+    ],
+    "vfx_files": [
+      "CN_001_Conjure_Frost_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "BM_001b_Ghosty_Grasp_battle.png",
+      "VFX_031_Black_Vine_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_ms_mallowe",
+    "hero_name": "Ms Mallowe",
+    "skill_name": "Time Warp",
+    "skill_type": "active",
+    "element": "light",
+    "vfx_keys": [
+      "light_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "CN_002c_Electric_Surge_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_ms_mallowe",
+    "hero_name": "Ms Mallowe",
+    "skill_name": "Temporal Flow",
+    "skill_type": "passive",
+    "element": "light",
+    "vfx_keys": [
+      "shadow_debuff"
+    ],
+    "vfx_files": [
+      "VFX_033b_Forbidden_Hex_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_ms_mallowe",
+    "hero_name": "Ms Mallowe",
+    "skill_name": "Time Loop",
+    "skill_type": "ultimate",
+    "element": "light",
+    "vfx_keys": [
+      "shadow_aoe"
+    ],
+    "vfx_files": [
+      "VFX_031_Black_Vine_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_fenris_alt",
+    "hero_name": "Fenris Alt",
+    "skill_name": "Split Attack",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_fenris_alt",
+    "hero_name": "Fenris Alt",
+    "skill_name": "Dual Nature",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_fenris_alt",
+    "hero_name": "Fenris Alt",
+    "skill_name": "Duality Explosion",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_aoe",
+      "shadow_impact",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "VFX_031_Black_Vine_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_requiem_singer",
+    "hero_name": "Requiem Singer",
+    "skill_name": "Requiem",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_heal"
+    ],
+    "vfx_files": [
+      "SS_002_Reanimation_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_requiem_singer",
+    "hero_name": "Requiem Singer",
+    "skill_name": "Peaceful Passing",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_requiem_singer",
+    "hero_name": "Requiem Singer",
+    "skill_name": "Eternal Rest",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_heal",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "SS_002_Reanimation_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_callum_alt",
+    "hero_name": "Callum Alt",
+    "skill_name": "Mental Spike",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "shadow_debuff_grasp"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "BM_001b_Ghosty_Grasp_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_callum_alt",
+    "hero_name": "Callum Alt",
+    "skill_name": "Mind Break",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "shadow_aura",
+      "shadow_debuff_grasp"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_033_Dark_Wind_battle.png",
+      "BM_001b_Ghosty_Grasp_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_callum_alt",
+    "hero_name": "Callum Alt",
+    "skill_name": "Psychic Explosion",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "shadow_debuff_grasp",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "BM_001b_Ghosty_Grasp_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_dark_overlord",
+    "hero_name": "Dark Overlord",
+    "skill_name": "Sweet Dreams",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "shadow_debuff_grasp"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "BM_001b_Ghosty_Grasp_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_dark_overlord",
+    "hero_name": "Dark Overlord",
+    "skill_name": "Nightmare Aura",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "shadow_aura",
+      "shadow_debuff_grasp"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_033_Dark_Wind_battle.png",
+      "BM_001b_Ghosty_Grasp_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_dark_overlord",
+    "hero_name": "Dark Overlord",
+    "skill_name": "Eternal Sleep",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_debuff_grasp",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "BM_001b_Ghosty_Grasp_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_father_fons_areco",
+    "hero_name": "Father Fons Areco",
+    "skill_name": "Rune Strike",
+    "skill_type": "active",
+    "element": "light",
+    "vfx_keys": [
+      "light_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "CN_002c_Electric_Surge_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_father_fons_areco",
+    "hero_name": "Father Fons Areco",
+    "skill_name": "Rune Shield",
+    "skill_type": "passive",
+    "element": "light",
+    "vfx_keys": [
+      "light_projectile",
+      "shadow_impact",
+      "shadow_aura",
+      "light_shield"
+    ],
+    "vfx_files": [
+      "CN_002c_Electric_Surge_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_033_Dark_Wind_battle.png",
+      "PR_001_Protection_Ward_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_father_fons_areco",
+    "hero_name": "Father Fons Areco",
+    "skill_name": "Rune Explosion",
+    "skill_type": "ultimate",
+    "element": "light",
+    "vfx_keys": [
+      "shadow_aoe",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_031_Black_Vine_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_marina",
+    "hero_name": "Marina",
+    "skill_name": "Curse Song",
+    "skill_type": "active",
+    "element": "water",
+    "vfx_keys": [
+      "water_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "CN_001_Conjure_Frost_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_marina",
+    "hero_name": "Marina",
+    "skill_name": "Cursed Aura",
+    "skill_type": "passive",
+    "element": "water",
+    "vfx_keys": [
+      "water_projectile",
+      "shadow_impact",
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "CN_001_Conjure_Frost_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_marina",
+    "hero_name": "Marina",
+    "skill_name": "Curse Flood",
+    "skill_type": "ultimate",
+    "element": "water",
+    "vfx_keys": [
+      "shadow_aoe",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_031_Black_Vine_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_salvar",
+    "hero_name": "Salvar",
+    "skill_name": "Nullify",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_salvar",
+    "hero_name": "Salvar",
+    "skill_name": "Void Body",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_salvar",
+    "hero_name": "Salvar",
+    "skill_name": "Absolute Nullification",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_astaroth",
+    "hero_name": "Astaroth",
+    "skill_name": "Divine Eclipse",
+    "skill_type": "active",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_astaroth",
+    "hero_name": "Astaroth",
+    "skill_name": "God of Darkness",
+    "skill_type": "passive",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "shadow_aura"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "VFX_033_Dark_Wind_battle.png"
+    ]
+  },
+  {
+    "hero_id": "hero_astaroth",
+    "hero_name": "Astaroth",
+    "skill_name": "Total Eclipse",
+    "skill_type": "ultimate",
+    "element": "shadow",
+    "vfx_keys": [
+      "shadow_projectile",
+      "shadow_impact",
+      "shadow_aoe_void"
+    ],
+    "vfx_files": [
+      "VFX_021_Dark_Wind_battle.png",
+      "VFX_022_Shadow_Flame_battle.png",
+      "FS_004_Abyssal_Gate_battle.png"
+    ]
+  }
+]

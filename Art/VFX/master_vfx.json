@@ -1,0 +1,236 @@
+{
+  "shadow_projectile": {
+    "file": "VFX_021_Dark_Wind",
+    "name": "Dark Wind",
+    "element": "shadow",
+    "category": "projectile"
+  },
+  "shadow_projectile_2": {
+    "file": "SZ_001_Phantom_Bolt",
+    "name": "Phantom Bolt",
+    "element": "shadow",
+    "category": "projectile"
+  },
+  "shadow_projectile_3": {
+    "file": "VFX_032_Eitures_Surge",
+    "name": "Eitures Surge",
+    "element": "shadow",
+    "category": "projectile"
+  },
+  "shadow_projectile_4": {
+    "file": "NG_002_Entures_Surge",
+    "name": "Entures Surge",
+    "element": "shadow",
+    "category": "projectile"
+  },
+  "fire_projectile": {
+    "file": "VF_023_Cursed_Flames",
+    "name": "Cursed Flames",
+    "element": "fire",
+    "category": "projectile"
+  },
+  "fire_projectile_2": {
+    "file": "DS_003_Cursed_Flames",
+    "name": "Cursed Flames Alt",
+    "element": "fire",
+    "category": "projectile"
+  },
+  "nature_projectile": {
+    "file": "VFX_023_Toxic_Bomb",
+    "name": "Toxic Bomb",
+    "element": "nature",
+    "category": "projectile"
+  },
+  "water_projectile": {
+    "file": "CN_001_Conjure_Frost",
+    "name": "Conjure Frost",
+    "element": "water",
+    "category": "projectile"
+  },
+  "light_projectile": {
+    "file": "CN_002c_Electric_Surge",
+    "name": "Electric Surge",
+    "element": "light",
+    "category": "projectile"
+  },
+  "shadow_impact": {
+    "file": "VFX_022_Shadow_Flame",
+    "name": "Shadow Flame",
+    "element": "shadow",
+    "category": "impact"
+  },
+  "shadow_impact_2": {
+    "file": "VFX_033c_Eitures_Surge",
+    "name": "Eitures Surge Impact",
+    "element": "shadow",
+    "category": "impact"
+  },
+  "shadow_impact_3": {
+    "file": "NG_003_Shadow_Flame",
+    "name": "Shadow Flame Alt",
+    "element": "shadow",
+    "category": "impact"
+  },
+  "fire_impact": {
+    "file": "DS_002_Soulfire_Slash",
+    "name": "Soulfire Slash",
+    "element": "fire",
+    "category": "impact"
+  },
+  "shadow_impact_spirit": {
+    "file": "FT_001_Spirit_Flames",
+    "name": "Spirit Flames",
+    "element": "shadow",
+    "category": "impact"
+  },
+  "shadow_aoe": {
+    "file": "VFX_031_Black_Vine",
+    "name": "Black Vine AoE",
+    "element": "shadow",
+    "category": "aoe"
+  },
+  "shadow_aoe_void": {
+    "file": "FS_004_Abyssal_Gate",
+    "name": "Abyssal Gate",
+    "element": "shadow",
+    "category": "aoe"
+  },
+  "fire_aoe": {
+    "file": "BM_001_Helflame_Wave",
+    "name": "Helflame Wave",
+    "element": "fire",
+    "category": "aoe"
+  },
+  "fire_aoe_death": {
+    "file": "VFX_042_Death_Flames",
+    "name": "Death Flames",
+    "element": "fire",
+    "category": "aoe"
+  },
+  "nature_aoe": {
+    "file": "MX_031_Earthquake",
+    "name": "Earthquake",
+    "element": "nature",
+    "category": "aoe"
+  },
+  "nature_aoe_2": {
+    "file": "DT_004_Earthquake",
+    "name": "Earthquake Alt",
+    "element": "nature",
+    "category": "aoe"
+  },
+  "shadow_damage": {
+    "file": "NG_008_Shadow_Dive",
+    "name": "Shadow Dive",
+    "element": "shadow",
+    "category": "damage"
+  },
+  "shadow_damage_2": {
+    "file": "FP_005_Phantom_Barrage",
+    "name": "Phantom Barrage",
+    "element": "shadow",
+    "category": "damage"
+  },
+  "shadow_damage_3": {
+    "file": "NG_002b_Shadow_Disve",
+    "name": "Shadow Disve",
+    "element": "shadow",
+    "category": "damage"
+  },
+  "shadow_heal": {
+    "file": "SS_002_Reanimation",
+    "name": "Reanimation",
+    "element": "shadow",
+    "category": "heal"
+  },
+  "light_heal": {
+    "file": "HP_001_Healing_Light",
+    "name": "Healing Light",
+    "element": "light",
+    "category": "heal"
+  },
+  "fire_heal": {
+    "file": "FT_001b_Heared_Dlame",
+    "name": "Hearted Flame",
+    "element": "fire",
+    "category": "heal"
+  },
+  "light_shield": {
+    "file": "PR_001_Protection_Ward",
+    "name": "Protection Ward",
+    "element": "light",
+    "category": "shield"
+  },
+  "light_shield_sacred": {
+    "file": "ES_001_Sacred_Barrier",
+    "name": "Sacred Barrier",
+    "element": "light",
+    "category": "shield"
+  },
+  "shadow_aura": {
+    "file": "VFX_033_Dark_Wind",
+    "name": "Dark Wind Aura",
+    "element": "shadow",
+    "category": "aura"
+  },
+  "shadow_aura_spirit": {
+    "file": "FT_002_Spirit_Flames",
+    "name": "Spirit Flames Aura",
+    "element": "shadow",
+    "category": "aura"
+  },
+  "fire_buff": {
+    "file": "VF_004_Raging_Howl",
+    "name": "Raging Howl",
+    "element": "fire",
+    "category": "buff"
+  },
+  "shadow_debuff": {
+    "file": "VFX_033b_Forbidden_Hex",
+    "name": "Forbidden Hex",
+    "element": "shadow",
+    "category": "debuff"
+  },
+  "shadow_debuff_grasp": {
+    "file": "BM_001b_Ghosty_Grasp",
+    "name": "Ghosty Grasp",
+    "element": "shadow",
+    "category": "debuff"
+  },
+  "shadow_debuff_corrosion": {
+    "file": "BM_003_Evil_Corrosion",
+    "name": "Evil Corrosion",
+    "element": "shadow",
+    "category": "debuff"
+  },
+  "shadow_dot": {
+    "file": "VFX_028_Black_Vine",
+    "name": "Black Vine DoT",
+    "element": "shadow",
+    "category": "dot"
+  },
+  "shadow_dot_plague": {
+    "file": "FS_002_Corruption_Plague",
+    "name": "Corruption Plague",
+    "element": "shadow",
+    "category": "dot"
+  },
+  "fire_dot": {
+    "file": "FN_001_Lone_Embers",
+    "name": "Lone Embers",
+    "element": "fire",
+    "category": "dot"
+  },
+  "nature_summon": {
+    "file": "CN_002_Conjure_Wose",
+    "name": "Conjure Wose",
+    "element": "nature",
+    "category": "summon"
+  },
+  "nature_summon_vine": {
+    "file": "NG_002c_Conjure_Wive",
+    "name": "Conjure Wive",
+    "element": "nature",
+    "category": "summon"
+  }
+}

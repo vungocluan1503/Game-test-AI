@@ -1,0 +1,542 @@
+[
+  {
+    "source": "Sheet1",
+    "row": 0,
+    "col": 0,
+    "label": "BG_031_Fearling_Havencage",
+    "filename": "S1_BG_031_Fearling_Havencage.png",
+    "battle_filename": "S1_BG_031_Fearling_Havencage_battle.png",
+    "orig_size": [
+      293,
+      165
+    ]
+  },
+  {
+    "source": "Sheet1",
+    "row": 0,
+    "col": 1,
+    "label": "BG_032_Ghost_Hunter_Refuge",
+    "filename": "S1_BG_032_Ghost_Hunter_Refuge.png",
+    "battle_filename": "S1_BG_032_Ghost_Hunter_Refuge_battle.png",
+    "orig_size": [
+      298,
+      165
+    ]
+  },
+  {
+    "source": "Sheet1",
+    "row": 0,
+    "col": 2,
+    "label": "BG_033_Cyras_Chambers",
+    "filename": "S1_BG_033_Cyras_Chambers.png",
+    "battle_filename": "S1_BG_033_Cyras_Chambers_battle.png",
+    "orig_size": [
+      294,
+      165
+    ]
+  },
+  {
+    "source": "Sheet1",
+    "row": 0,
+    "col": 3,
+    "label": "BG_035_Alexandra_Lab",
+    "filename": "S1_BG_035_Alexandra_Lab.png",
+    "battle_filename": "S1_BG_035_Alexandra_Lab_battle.png",
+    "orig_size": [
+      299,
+      165
+    ]
+  },
+  {
+    "source": "Sheet1",
+    "row": 0,
+    "col": 4,
+    "label": "BG_036_Jonemaths_Lab",
+    "filename": "S1_BG_036_Jonemaths_Lab.png",
+    "battle_filename": "S1_BG_036_Jonemaths_Lab_battle.png",
+    "orig_size": [
+      293,
+      165
+    ]
+  },
+  {
+    "source": "Sheet1",
+    "row": 1,
+    "col": 0,
+    "label": "BG_037_Hellflame_Passage",
+    "filename": "S1_BG_037_Hellflame_Passage.png",
+    "battle_filename": "S1_BG_037_Hellflame_Passage_battle.png",
+    "orig_size": [
+      293,
+      164
+    ]
+  },
+  {
+    "source": "Sheet1",
+    "row": 1,
+    "col": 1,
+    "label": "BG_038_Bartholomews_Hideout",
+    "filename": "S1_BG_038_Bartholomews_Hideout.png",
+    "battle_filename": "S1_BG_038_Bartholomews_Hideout_battle.png",
+    "orig_size": [
+      298,
+      164
+    ]
+  },
+  {
+    "source": "Sheet1",
+    "row": 1,
+    "col": 2,
+    "label": "BG_039_Death_Fortress",
+    "filename": "S1_BG_039_Death_Fortress.png",
+    "battle_filename": "S1_BG_039_Death_Fortress_battle.png",
+    "orig_size": [
+      294,
+      164
+    ]
+  },
+  {
+    "source": "Sheet1",
+    "row": 1,
+    "col": 3,
+    "label": "BG_040_Fearfi_Forest",
+    "filename": "S1_BG_040_Fearfi_Forest.png",
+    "battle_filename": "S1_BG_040_Fearfi_Forest_battle.png",
+    "orig_size": [
+      299,
+      164
+    ]
+  },
+  {
+    "source": "Sheet1",
+    "row": 1,
+    "col": 4,
+    "label": "BG_042_Dertroyes_Library",
+    "filename": "S1_BG_042_Dertroyes_Library.png",
+    "battle_filename": "S1_BG_042_Dertroyes_Library_battle.png",
+    "orig_size": [
+      293,
+      164
+    ]
+  },
+  {
+    "source": "Sheet1",
+    "row": 2,
+    "col": 0,
+    "label": "BG_047_Hellflame_Passage2",
+    "filename": "S1_BG_047_Hellflame_Passage2.png",
+    "battle_filename": "S1_BG_047_Hellflame_Passage2_battle.png",
+    "orig_size": [
+      293,
+      164
+    ]
+  },
+  {
+    "source": "Sheet1",
+    "row": 2,
+    "col": 1,
+    "label": "BG_043_Bartholoneths_Hideout",
+    "filename": "S1_BG_043_Bartholoneths_Hideout.png",
+    "battle_filename": "S1_BG_043_Bartholoneths_Hideout_battle.png",
+    "orig_size": [
+      298,
+      164
+    ]
+  },
+  {
+    "source": "Sheet1",
+    "row": 2,
+    "col": 2,
+    "label": "BG_045_Death_Harbor",
+    "filename": "S1_BG_045_Death_Harbor.png",
+    "battle_filename": "S1_BG_045_Death_Harbor_battle.png",
+    "orig_size": [
+      294,
+      164
+    ]
+  },
+  {
+    "source": "Sheet1",
+    "row": 2,
+    "col": 3,
+    "label": "BG_048_Wasnale_Forest",
+    "filename": "S1_BG_048_Wasnale_Forest.png",
+    "battle_filename": "S1_BG_048_Wasnale_Forest_battle.png",
+    "orig_size": [
+      299,
+      164
+    ]
+  },
+  {
+    "source": "Sheet1",
+    "row": 2,
+    "col": 4,
+    "label": "BG_058_Dertroyes_Dungeon",
+    "filename": "S1_BG_058_Dertroyes_Dungeon.png",
+    "battle_filename": "S1_BG_058_Dertroyes_Dungeon_battle.png",
+    "orig_size": [
+      293,
+      164
+    ]
+  },
+  {
+    "source": "Sheet1",
+    "row": 3,
+    "col": 0,
+    "label": "BG_047b_Heithmee_Masma",
+    "filename": "S1_BG_047b_Heithmee_Masma.png",
+    "battle_filename": "S1_BG_047b_Heithmee_Masma_battle.png",
+    "orig_size": [
+      293,
+      163
+    ]
+  },
+  {
+    "source": "Sheet1",
+    "row": 3,
+    "col": 1,
+    "label": "BG_046_Earth_Oclian_Mit",
+    "filename": "S1_BG_046_Earth_Oclian_Mit.png",
+    "battle_filename": "S1_BG_046_Earth_Oclian_Mit_battle.png",
+    "orig_size": [
+      298,
+      163
+    ]
+  },
+  {
+    "source": "Sheet1",
+    "row": 3,
+    "col": 2,
+    "label": "BG_065_The_Nix",
+    "filename": "S1_BG_065_The_Nix.png",
+    "battle_filename": "S1_BG_065_The_Nix_battle.png",
+    "orig_size": [
+      294,
+      163
+    ]
+  },
+  {
+    "source": "Sheet1",
+    "row": 3,
+    "col": 3,
+    "label": "BG_055_Howean_Kit",
+    "filename": "S1_BG_055_Howean_Kit.png",
+    "battle_filename": "S1_BG_055_Howean_Kit_battle.png",
+    "orig_size": [
+      299,
+      163
+    ]
+  },
+  {
+    "source": "Sheet1",
+    "row": 3,
+    "col": 4,
+    "label": "BG_055b_Dertley_Caleer",
+    "filename": "S1_BG_055b_Dertley_Caleer.png",
+    "battle_filename": "S1_BG_055b_Dertley_Caleer_battle.png",
+    "orig_size": [
+      293,
+      163
+    ]
+  },
+  {
+    "source": "Sheet1",
+    "row": 4,
+    "col": 0,
+    "label": "BG_057_Fearling_Bridge",
+    "filename": "S1_BG_057_Fearling_Bridge.png",
+    "battle_filename": "S1_BG_057_Fearling_Bridge_battle.png",
+    "orig_size": [
+      293,
+      160
+    ]
+  },
+  {
+    "source": "Sheet1",
+    "row": 4,
+    "col": 1,
+    "label": "BG_051_Coristen_Flare",
+    "filename": "S1_BG_051_Coristen_Flare.png",
+    "battle_filename": "S1_BG_051_Coristen_Flare_battle.png",
+    "orig_size": [
+      298,
+      160
+    ]
+  },
+  {
+    "source": "Sheet1",
+    "row": 4,
+    "col": 2,
+    "label": "BG_055c_Grimsalar_Fortress",
+    "filename": "S1_BG_055c_Grimsalar_Fortress.png",
+    "battle_filename": "S1_BG_055c_Grimsalar_Fortress_battle.png",
+    "orig_size": [
+      294,
+      160
+    ]
+  },
+  {
+    "source": "Sheet1",
+    "row": 4,
+    "col": 3,
+    "label": "BG_056_Vielis_Hollow",
+    "filename": "S1_BG_056_Vielis_Hollow.png",
+    "battle_filename": "S1_BG_056_Vielis_Hollow_battle.png",
+    "orig_size": [
+      299,
+      160
+    ]
+  },
+  {
+    "source": "Sheet1",
+    "row": 4,
+    "col": 4,
+    "label": "BG_059_Warns_Lava_Pit",
+    "filename": "S1_BG_059_Warns_Lava_Pit.png",
+    "battle_filename": "S1_BG_059_Warns_Lava_Pit_battle.png",
+    "orig_size": [
+      293,
+      160
+    ]
+  },
+  {
+    "source": "Sheet2",
+    "row": 0,
+    "col": 0,
+    "label": "Fearlett_Office",
+    "filename": "S2_Fearlett_Office.png",
+    "battle_filename": "S2_Fearlett_Office_battle.png",
+    "orig_size": [
+      295,
+      194
+    ]
+  },
+  {
+    "source": "Sheet2",
+    "row": 0,
+    "col": 1,
+    "label": "Fearlett_Library",
+    "filename": "S2_Fearlett_Library.png",
+    "battle_filename": "S2_Fearlett_Library_battle.png",
+    "orig_size": [
+      296,
+      194
+    ]
+  },
+  {
+    "source": "Sheet2",
+    "row": 0,
+    "col": 2,
+    "label": "Forbidden_Woods",
+    "filename": "S2_Forbidden_Woods.png",
+    "battle_filename": "S2_Forbidden_Woods_battle.png",
+    "orig_size": [
+      295,
+      194
+    ]
+  },
+  {
+    "source": "Sheet2",
+    "row": 0,
+    "col": 3,
+    "label": "Shadows_Courtyard",
+    "filename": "S2_Shadows_Courtyard.png",
+    "battle_filename": "S2_Shadows_Courtyard_battle.png",
+    "orig_size": [
+      296,
+      194
+    ]
+  },
+  {
+    "source": "Sheet2",
+    "row": 0,
+    "col": 4,
+    "label": "Dormitory",
+    "filename": "S2_Dormitory.png",
+    "battle_filename": "S2_Dormitory_battle.png",
+    "orig_size": [
+      294,
+      194
+    ]
+  },
+  {
+    "source": "Sheet2",
+    "row": 1,
+    "col": 0,
+    "label": "Spirit_Maple_Tree",
+    "filename": "S2_Spirit_Maple_Tree.png",
+    "battle_filename": "S2_Spirit_Maple_Tree_battle.png",
+    "orig_size": [
+      295,
+      194
+    ]
+  },
+  {
+    "source": "Sheet2",
+    "row": 1,
+    "col": 1,
+    "label": "Shrine_Room",
+    "filename": "S2_Shrine_Room.png",
+    "battle_filename": "S2_Shrine_Room_battle.png",
+    "orig_size": [
+      296,
+      194
+    ]
+  },
+  {
+    "source": "Sheet2",
+    "row": 1,
+    "col": 2,
+    "label": "Washing_Area",
+    "filename": "S2_Washing_Area.png",
+    "battle_filename": "S2_Washing_Area_battle.png",
+    "orig_size": [
+      295,
+      194
+    ]
+  },
+  {
+    "source": "Sheet2",
+    "row": 1,
+    "col": 3,
+    "label": "Ritual_Room",
+    "filename": "S2_Ritual_Room.png",
+    "battle_filename": "S2_Ritual_Room_battle.png",
+    "orig_size": [
+      296,
+      194
+    ]
+  },
+  {
+    "source": "Sheet2",
+    "row": 1,
+    "col": 4,
+    "label": "Alchemy_Room",
+    "filename": "S2_Alchemy_Room.png",
+    "battle_filename": "S2_Alchemy_Room_battle.png",
+    "orig_size": [
+      294,
+      194
+    ]
+  },
+  {
+    "source": "Sheet2",
+    "row": 2,
+    "col": 0,
+    "label": "Yins_Image_Tree",
+    "filename": "S2_Yins_Image_Tree.png",
+    "battle_filename": "S2_Yins_Image_Tree_battle.png",
+    "orig_size": [
+      295,
+      195
+    ]
+  },
+  {
+    "source": "Sheet2",
+    "row": 2,
+    "col": 1,
+    "label": "Stone_Prison",
+    "filename": "S2_Stone_Prison.png",
+    "battle_filename": "S2_Stone_Prison_battle.png",
+    "orig_size": [
+      296,
+      195
+    ]
+  },
+  {
+    "source": "Sheet2",
+    "row": 2,
+    "col": 2,
+    "label": "Bore_Chamber",
+    "filename": "S2_Bore_Chamber.png",
+    "battle_filename": "S2_Bore_Chamber_battle.png",
+    "orig_size": [
+      295,
+      195
+    ]
+  },
+  {
+    "source": "Sheet2",
+    "row": 2,
+    "col": 3,
+    "label": "Iniques_Throne_Room",
+    "filename": "S2_Iniques_Throne_Room.png",
+    "battle_filename": "S2_Iniques_Throne_Room_battle.png",
+    "orig_size": [
+      296,
+      195
+    ]
+  },
+  {
+    "source": "Sheet2",
+    "row": 2,
+    "col": 4,
+    "label": "Willimas_Office",
+    "filename": "S2_Willimas_Office.png",
+    "battle_filename": "S2_Willimas_Office_battle.png",
+    "orig_size": [
+      294,
+      195
+    ]
+  },
+  {
+    "source": "Sheet2",
+    "row": 3,
+    "col": 0,
+    "label": "Vins_Hideout",
+    "filename": "S2_Vins_Hideout.png",
+    "battle_filename": "S2_Vins_Hideout_battle.png",
+    "orig_size": [
+      295,
+      193
+    ]
+  },
+  {
+    "source": "Sheet2",
+    "row": 3,
+    "col": 1,
+    "label": "Fearling_Prison",
+    "filename": "S2_Fearling_Prison.png",
+    "battle_filename": "S2_Fearling_Prison_battle.png",
+    "orig_size": [
+      296,
+      193
+    ]
+  },
+  {
+    "source": "Sheet2",
+    "row": 3,
+    "col": 2,
+    "label": "Cottage_Prowenspont",
+    "filename": "S2_Cottage_Prowenspont.png",
+    "battle_filename": "S2_Cottage_Prowenspont_battle.png",
+    "orig_size": [
+      295,
+      193
+    ]
+  },
+  {
+    "source": "Sheet2",
+    "row": 3,
+    "col": 3,
+    "label": "Rowans_Basement",
+    "filename": "S2_Rowans_Basement.png",
+    "battle_filename": "S2_Rowans_Basement_battle.png",
+    "orig_size": [
+      296,
+      193
+    ]
+  },
+  {
+    "source": "Sheet2",
+    "row": 3,
+    "col": 4,
+    "label": "Cendgs_Gazebo",
+    "filename": "S2_Cendgs_Gazebo.png",
+    "battle_filename": "S2_Cendgs_Gazebo_battle.png",
+    "orig_size": [
+      294,
+      193
+    ]
+  }
+]
